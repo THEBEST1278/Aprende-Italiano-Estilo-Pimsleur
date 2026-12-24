@@ -27,8 +27,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7d5824ae32` | come ti chiami? | KO-me ti KIA-mi? | ¿cómo te llamas? |  |
 | `f6661e9d12` | chiami |  | example in the note for: ¿cómo te llamas? |  |
 | `bd787610f8` | piacere | pia-CHE-re | mucho gusto |  |
-| `b6b5592ac8` | benvenuto! | ben-ve-NU-to! | ¡{>bienvenido/bienvenida}! (to a man) |  |
-| `a196c20f94` | benvenuta! | ben-ve-NU-ta! | ¡{>bienvenido/bienvenida}! (to a woman) |  |
+| `b6b5592ac8` | benvenuto! | ben-ve-NU-to! | ¡bienvenido! (to a man) |  |
+| `a196c20f94` | benvenuta! | ben-ve-NU-ta! | ¡bienvenida! (to a woman) |  |
 | `0fd32ba65c` | arrivederci | ar-ri-ve-DER-chi | adiós, hasta luego (formal) |  |
 | `2c423efc68` | a dopo | a DO-po | nos vemos luego, hasta luego |  |
 | `b1e45c606a` | ciao! come stai? | CHA-o! KO-me STA-i? | conversation: ¡Hola! ¿Cómo estás? |  |
@@ -37,7 +37,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `989f2abfb5` | mi chiamo… | mi KIA-mo… | conversation: Me llamo… (di tu nombre) |  |
 | `d4385bb466` | piacere! di dove sei? | pia-CHE-re! di DO-ve SE-i? | conversation: ¡Mucho gusto! ¿De dónde eres? |  |
 | `ef7046c096` | vengo dal Messico. è la mia prima volta in Italia. | VEN-go dal MES-si-ko. e la MI-a PRI-ma VOL-ta in i-TA-lia. | conversation: Vengo de México. Es mi primera vez en Italia. |  |
-| `9461129980` | davvero? benvenuto! | dav-VE-ro? ben-ve-NU-to! | conversation: ¿De verdad? ¡{>Bienvenido/Bienvenida}! |  |
+| `9461129980` | davvero? benvenuto! | dav-VE-ro? ben-ve-NU-to! | conversation: ¿De verdad? ¡Bienvenido! |  |
 | `1402c33d91` | grazie! piacere. | GRAT-tsie! pia-CHE-re. | conversation: ¡Gracias! Mucho gusto. |  |
 | `e42d988c47` | ciao, a dopo! | CHA-o, a DO-po! | conversation: ¡Chao, nos vemos luego! |  |
 | `981b381f14` | ciao! | CHA-o! | conversation: ¡Chao! |  |
@@ -216,9 +216,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `1bd67fcd1d` | il menù, per favore | il me-NU, per fa-VO-re | el menú, por favor |  |
 | `2c08073124` | cosa mi consiglia? | KO-za mi kon-SIL-lia? | ¿qué me recomienda? (a usted) |  |
-| `3664871499` | sono vegetariana | SO-no ve-dye-ta-RIA-na | soy {vegetariano/vegetariana} |  |
-| `bdaa263d90` | sono allergica alle noci | SO-no al-LER-dyi-ka AL-le NO-chi | soy {alérgico/alérgica} a las nueces |  |
-| `542d7ac44e` | alle noci | AL-le NO-chi | part of: soy {alérgico/alérgica} a las nueces |  |
+| `3664871499` | sono vegetariana | SO-no ve-dye-ta-RIA-na | soy vegetariana |  |
+| `bdaa263d90` | sono allergica alle noci | SO-no al-LER-dyi-ka AL-le NO-chi | soy alérgica a las nueces |  |
+| `542d7ac44e` | alle noci | AL-le NO-chi | part of: soy alérgica a las nueces |  |
 | `c3d11754bd` | una pizza margherita | U-na PIT-tsa mar-gue-RI-ta | una pizza margarita |  |
 | `c2cfb84393` | un bicchiere di vino rosso | un bik-KIE-re di VI-no ROS-so | una copa de vino tinto |  |
 | `3f99bbd188` | vino rosso | VI-no ROS-so | part of: una copa de vino tinto |  |
@@ -228,10 +228,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `cd27e46160` | è buonissimo | e buo-NIS-si-mo | está buenísimo |  |
 | `f75e17a1df` | buono |  | example in the note for: está buenísimo |  |
 | `58d23a476f` | buonissimo |  | example in the note for: está buenísimo |  |
-| `4baba92f47` | sono piena | SO-no PIE-na | estoy {lleno/llena} |  |
+| `4baba92f47` | sono piena | SO-no PIE-na | estoy llena |  |
 | `77b31ffd91` | il menù, per favore. | il me-NU, per fa-VO-re. | conversation: El menú, por favor. |  |
 | `d80f2af67e` | ecco. cosa prendi? | EK-ko. KO-za PREN-di? | conversation: Aquí está. ¿Qué vas a tomar? |  |
-| `3bf1040371` | una pizza margherita. sono vegetariana. | U-na PIT-tsa mar-gue-RI-ta. SO-no ve-dye-ta-RIA-na. | conversation: Una pizza margarita. Soy {vegetariano/vegetariana}. |  |
+| `3bf1040371` | una pizza margherita. sono vegetariana. | U-na PIT-tsa mar-gue-RI-ta. SO-no ve-dye-ta-RIA-na. | conversation: Una pizza margarita. Soy vegetariana. |  |
 | `4e4544da2c` | e da bere? un bicchiere di vino rosso? | e da BE-re? un bik-KIE-re di VI-no ROS-so? | conversation: ¿Y de beber? ¿Una copa de vino tinto? |  |
 | `5d3dc1326f` | sì, perfetto. buon appetito! | si, per-FET-to. buon ap-pe-TI-to! | conversation: Sí, perfecto. ¡Buen provecho! |  |
 | `b7c854196b` | buon appetito! ti piace? | buon ap-pe-TI-to! ti PIA-che? | conversation: ¡Buen provecho! ¿Te gusta? |  |
@@ -364,10 +364,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Italiano | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `e12e1dbd8b` | sono messicana | SO-no mes-si-KA-na | soy {mexicano/mexicana} |  |
-| `c29c076f68` | sono colombiana |  | example in the note for: soy {mexicano/mexicana} |  |
-| `dac053ffc9` | sono argentina |  | example in the note for: soy {mexicano/mexicana} |  |
-| `c677db5f13` | sono spagnola |  | example in the note for: soy {mexicano/mexicana} |  |
+| `e12e1dbd8b` | sono messicana | SO-no mes-si-KA-na | soy mexicana |  |
+| `c29c076f68` | sono colombiana |  | example in the note for: soy mexicana |  |
+| `dac053ffc9` | sono argentina |  | example in the note for: soy mexicana |  |
+| `c677db5f13` | sono spagnola |  | example in the note for: soy mexicana |  |
 | `5babde8dfd` | di dove sei? | di DO-ve SE-i? | ¿de dónde eres? |  |
 | `8b2198ecad` | vengo dal Messico | VEN-go dal MES-si-ko | vengo de México |  |
 | `be067646a0` | dove abiti? | DO-ve A-bi-ti? | ¿dónde vives? |  |
@@ -377,12 +377,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `39c33e6178` | studente |  | example in the note for: soy estudiante |  |
 | `1acf2d7f2f` | studentessa |  | example in the note for: soy estudiante |  |
 | `1daa22bcba` | lavoro in un ufficio | la-VO-ro in un uf-FI-cho | trabajo en una oficina |  |
-| `a247f61b95` | sono sposata | SO-no spo-ZA-ta | estoy {casado/casada} |  |
+| `a247f61b95` | sono sposata | SO-no spo-ZA-ta | estoy casada |  |
 | `750b2c2f6e` | sto imparando l'italiano | sto im-pa-RAN-do li-ta-LIA-no | estoy aprendiendo italiano |  |
 | `945586bee4` | è la mia prima volta in Italia | e la MI-a PRI-ma VOL-ta in i-TA-lia | es mi primera vez en Italia |  |
 | `a0a93b61e3` | in Italia | in i-TA-lia | part of: es mi primera vez en Italia |  |
 | `ae8550bd77` | la mia prima volta |  | example in the note for: es mi primera vez en Italia |  |
-| `deea3d2be3` | sono messicana. abito in Messico. | SO-no mes-si-KA-na. A-bi-to in MES-si-ko. | conversation: Soy {mexicano/mexicana}. Vivo en México. |  |
+| `deea3d2be3` | sono messicana. abito in Messico. | SO-no mes-si-KA-na. A-bi-to in MES-si-ko. | conversation: Soy mexicana. Vivo en México. |  |
 | `1c2b9f8763` | lavoro in un ufficio. e tu? | la-VO-ro in un uf-FI-cho. e tu? | conversation: Trabajo en una oficina. ¿Y tú? |  |
 | `71cdd4ece2` | sono studentessa. parli bene italiano! | SO-no stu-den-TES-sa. PAR-li BE-ne i-ta-LIA-no! | conversation: Soy estudiante. ¡Hablas bien italiano! |  |
 | `313b85b4ab` | grazie! sto imparando l'italiano. | GRAT-tsie! sto im-pa-RAN-do li-ta-LIA-no. | conversation: ¡Gracias! Estoy aprendiendo italiano. |  |
@@ -412,7 +412,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `53402803e7` | che bello! chi è? | ke BEL-lo! ki E? | conversation: ¡Qué bonito! ¿Quién es? |  |
 | `b620f08ce1` | è mio fratello. e questi sono i miei genitori. | e MI-o fra-TEL-lo. e KUE-sti SO-no i MIE-i dye-ni-TO-ri. | conversation: Es mi hermano. Y estos son mis padres. |  |
 | `c3610ad423` | sì, due: un figlio e una figlia. e tu? | si, DU-e: un FIL-lio e U-na FIL-lia. e tu? | conversation: Sí, dos: un hijo y una hija. ¿Y tú? |  |
-| `528921b29b` | non ancora. sono sposata. | non an-KO-ra. SO-no spo-ZA-ta. | conversation: Todavía no. Estoy {casado/casada}. |  |
+| `528921b29b` | non ancora. sono sposata. | non an-KO-ra. SO-no spo-ZA-ta. | conversation: Todavía no. Estoy casada. |  |
 
 ## Unidad 16 · El tiempo libre
 
@@ -511,20 +511,20 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Italiano | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `c237bd8817` | sono stanca | SO-no STAN-ka | estoy {cansado/cansada} |  |
-| `e5a8d8f2d5` | sei stanco? | SE-i STAN-ko? | ¿estás {>cansado/cansada}? (to a man) |  |
-| `54b0617250` | sei stanca? | SE-i STAN-ka? | ¿estás {>cansado/cansada}? (to a woman) |  |
-| `b242fe5776` | sono contenta | SO-no kon-TEN-ta | estoy {contento/contenta} |  |
+| `c237bd8817` | sono stanca | SO-no STAN-ka | estoy cansada |  |
+| `e5a8d8f2d5` | sei stanco? | SE-i STAN-ko? | ¿estás cansado? (to a man) |  |
+| `54b0617250` | sei stanca? | SE-i STAN-ka? | ¿estás cansada? (to a woman) |  |
+| `b242fe5776` | sono contenta | SO-no kon-TEN-ta | estoy contenta |  |
 | `5476f432cc` | sono triste | SO-no TRI-ste | estoy triste |  |
-| `b417123d8c` | sono preoccupata | SO-no pre-ok-ku-PA-ta | estoy {preocupado/preocupada} |  |
-| `7b36c0d143` | sono annoiata | SO-no an-no-YA-ta | estoy {aburrido/aburrida} |  |
-| `5ae6e521b3` | sono emozionata | SO-no e-mot-tsio-NA-ta | estoy {emocionado/emocionada} |  |
+| `b417123d8c` | sono preoccupata | SO-no pre-ok-ku-PA-ta | estoy preocupada |  |
+| `7b36c0d143` | sono annoiata | SO-no an-no-YA-ta | estoy aburrida |  |
+| `5ae6e521b3` | sono emozionata | SO-no e-mot-tsio-NA-ta | estoy emocionada |  |
 | `91d77177b3` | tutto bene? | TUT-to BE-ne? | ¿todo bien? |  |
 | `57ebb1786f` | che cosa c'è? | ke KO-za CHE? | ¿qué pasa? |  |
 | `9dac0984fd` | non ti preoccupare | non ti pre-ok-ku-PA-re | no te preocupes |  |
 | `6c53034463` | mi manchi | mi MAN-ki | te extraño |  |
 | `ffd2fb274c` | tutto bene? che cosa c'è? | TUT-to BE-ne? ke KO-za CHE? | conversation: ¿Todo bien? ¿Qué pasa? |  |
-| `161d80ef99` | sono stanca, e sono preoccupata. | SO-no STAN-ka, e SO-no pre-ok-ku-PA-ta. | conversation: Estoy {cansado/cansada}, y estoy {preocupado/preocupada}. |  |
+| `161d80ef99` | sono stanca, e sono preoccupata. | SO-no STAN-ka, e SO-no pre-ok-ku-PA-ta. | conversation: Estoy cansada, y estoy preocupada. |  |
 | `69b7032e13` | mia madre è malata. | MI-a MA-dre e ma-LA-ta. | conversation: Mi mamá está enferma. |  |
 | `7d77d103b6` | mi dispiace. non ti preoccupare. | mi di-SPIA-che. non ti pre-ok-ku-PA-re. | conversation: Lo siento. No te preocupes. |  |
 | `ed3955c7c8` | grazie. sei gentile. | GRAT-tsie. SE-i dyen-TI-le. | conversation: Gracias. Eres amable. |  |
@@ -541,7 +541,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `62305569da` | dov'è la farmacia? | do-VE la far-ma-CHI-a? | ¿dónde está la farmacia? |  |
 | `69d79c6975` | chiamate un'ambulanza! | kia-MA-te u-nam-bu-LAN-tsa! | ¡llamen a una ambulancia! |  |
 | `894b17017c` | aiuto! | a-YU-to! | ¡ayuda! |  |
-| `40c469256c` | sono malata | SO-no ma-LA-ta | estoy {enfermo/enferma} |  |
+| `40c469256c` | sono malata | SO-no ma-LA-ta | estoy enferma |  |
 | `9b82586499` | ho la febbre | o la FEB-bre | tengo fiebre |  |
 | `e0afe77946` | guarisci presto! | gua-RI-shi PRE-sto! | ¡que te mejores pronto! |  |
 | `c4a08eb6ca` | buongiorno, mi dica. | buon-DYOR-no, mi DI-ka. | conversation: Buenos días, dígame. |  |
@@ -570,7 +570,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a244ee6acc` | ci sentiamo! | chi sen-TIA-mo! | ¡hablamos! |  |
 | `9e539ed35d` | ciao! sono io. mi senti? | CHA-o! SO-no I-o. mi SEN-ti? | conversation: ¡Hola! Soy yo. ¿Me oyes? |  |
 | `84ef617684` | chi parla? non ti sento. | ki PAR-la? non ti SEN-to. | conversation: ¿Quién habla? No te oigo. |  |
-| `fdfa7ed2eb` | sono io, il tuo amica! | SO-no I-o, il TU-o a-MI-ka! | conversation: ¡Soy yo, tu {amigo/amiga}! |  |
+| `fdfa7ed2eb` | sono io, il tuo amica! | SO-no I-o, il TU-o a-MI-ka! | conversation: ¡Soy yo, tu amiga! |  |
 | `8c32fb83e4` | ah, scusa! la batteria è scarica. ti richiamo più tardi. | a, SKU-za! la bat-te-RI-a e SKA-ri-ka. ti ri-KIA-mo piu TAR-di. | conversation: ¡Ah, perdón! Se me acabó la batería. Te llamo más tarde. |  |
 | `9117e1aced` | meglio: mandami un messaggio su WhatsApp. | MEL-lio: MAN-da-mi un mes-SAD-dyo su UATS-ap. | conversation: Mejor: mándame un mensaje por WhatsApp. |  |
 | `6677aad241` | d'accordo. ci sentiamo! | dak-KOR-do. chi sen-TIA-mo! | conversation: De acuerdo. ¡Hablamos! |  |
@@ -616,7 +616,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9c6739b10c` | se Dio vuole | se DI-o VUO-le | si Dios quiere |  |
 | `571712514b` | la pace sia con te | la PA-che SI-a kon te | la paz sea contigo |  |
 | `7ae32df5e8` | amen | A-men | amén |  |
-| `e5386cc5c1` | benvenuto! è la prima volta qui? | ben-ve-NU-to! e la PRI-ma VOL-ta kui? | conversation: ¡{>Bienvenido/Bienvenida}! ¿Es la primera vez aquí? |  |
+| `e5386cc5c1` | benvenuto! è la prima volta qui? | ben-ve-NU-to! e la PRI-ma VOL-ta kui? | conversation: ¡Bienvenido! ¿Es la primera vez aquí? |  |
 | `9d65b2569d` | sì. a casa vado in chiesa la domenica. | si. a KA-za VA-do in KIE-za la do-ME-ni-ka. | conversation: Sí. En casa voy a la iglesia los domingos. |  |
 | `ec8a5e83df` | che bello. leggi la Bibbia? | ke BEL-lo. LED-dyi la BIB-bia? | conversation: Qué bonito. ¿Lees la Biblia? |  |
 | `00f52e2a80` | sì, ogni giorno. credo in Dio. | si, O-ñi DYOR-no. KRE-do in DI-o. | conversation: Sí, cada día. Creo en Dios. |  |
@@ -871,8 +871,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d70628b847` | mi piace ma è caro | mi PIA-che ma e KA-ro | me gusta, pero es caro |  |
 | `1382244e17` | ma |  | example in the note for: me gusta, pero es caro |  |
 | `bf95ec5111` | però |  | example in the note for: me gusta, pero es caro |  |
-| `5286f88d48` | resto a casa perché sono stanca | RE-sto a KA-za per-KE SO-no STAN-ka | me quedo en casa porque estoy {cansado/cansada} |  |
-| `3863ee537c` | perché sono stanca | per-KE SO-no STAN-ka | part of: me quedo en casa porque estoy {cansado/cansada} |  |
+| `5286f88d48` | resto a casa perché sono stanca | RE-sto a KA-za per-KE SO-no STAN-ka | me quedo en casa porque estoy cansada |  |
+| `3863ee537c` | perché sono stanca | per-KE SO-no STAN-ka | part of: me quedo en casa porque estoy cansada |  |
 | `69f2413171` | se piove resto a casa | se PIO-ve RE-sto a KA-za | si llueve, me quedo en casa |  |
 | `00762ccfa7` | se |  | example in the note for: si llueve, me quedo en casa |  |
 | `fea4c17ba0` | quindi | KUIN-di | entonces, por lo tanto |  |
@@ -884,7 +884,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `42b146400c` | usciamo stasera? | u-SHA-mo sta-SE-ra? | conversation: ¿Salimos esta noche? |  |
 | `443059f117` | se piove resto a casa. | se PIO-ve RE-sto a KA-za. | conversation: Si llueve, me quedo en casa. |  |
 | `fa1965f6c4` | piove, però andiamo al cinema! | PIO-ve, pe-RO an-DIA-mo al CHI-ne-ma! | conversation: ¡Llueve, pero vamos al cine! |  |
-| `484552f3f2` | mi piace il cinema, ma sono stanca. | mi PIA-che il CHI-ne-ma, ma SO-no STAN-ka. | conversation: Me gusta el cine, pero estoy {cansado/cansada}. |  |
+| `484552f3f2` | mi piace il cinema, ma sono stanca. | mi PIA-che il CHI-ne-ma, ma SO-no STAN-ka. | conversation: Me gusta el cine, pero estoy cansada. |  |
 | `f1ebd056b7` | anch'io. allora restiamo a casa! | an-KI-o. al-LO-ra re-STIA-mo a KA-za! | conversation: Yo también. ¡Entonces nos quedamos en casa! |  |
 
 ## Unidad 37 · Ya, nunca, todavía
