@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 777 recorded so far.
+For a woman: these are the forms a woman says. 0 of 808 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -977,3 +977,39 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4f2d105995` | andrò | an-DRO | example for ò: iré |  |
 | `361166b269` | più | piu | name of ù (letter) |  |
 | `869900e058` | giù | dyu | example for ù: abajo |  |
+
+## Short texts
+
+| File name | Italiano | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `430e87c5cf` | aperto | a-PER-to | Letreros en la calle: Abierto |  |
+| `79fea048ea` | oggi chiuso | OD-dyi KIU-zo | Letreros en la calle: Cerrado hoy |  |
+| `fb430e74e5` | farmacia | far-ma-CHI-a | Letreros en la calle: Farmacia |  |
+| `15b443c67d` | ciao! mi chiamo Giulia. | CHA-o! mi KIA-mo DYU-lia. | Giulia se presenta: ¡Hola! Me llamo Giulia. |  |
+| `8688830d0a` | abito a Roma. | A-bi-to a RO-ma. | Giulia se presenta: Vivo en Roma. |  |
+| `512a0e7a49` | ho trent'anni e sono insegnante. | o tren-TAN-ni e SO-no in-se-ÑAN-te. | Giulia se presenta: Tengo treinta años y soy maestra. |  |
+| `9b788fccaa` | sono sposata e ho due figli. | SO-no spo-ZA-ta e o DU-e FIL-li. | Giulia se presenta: Estoy casada y tengo dos hijos. |  |
+| `cf82858576` | mi piace la musica. | mi PIA-che la MU-zi-ka. | Giulia se presenta: Me gusta la música. |  |
+| `e220b748f3` | vai al mercato, per favore. | VA-i al mer-KA-to, per fa-VO-re. | La lista de compras: Por favor, ve al mercado. |  |
+| `8a4f80d060` | abbiamo bisogno di pane, latte e uova. | ab-BIA-mo bi-ZO-ño di PA-ne, LAT-te e UO-va. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `8937e4a2f8` | e un chilo di pomodori. | e un KI-lo di po-mo-DO-ri. | La lista de compras: Y un kilo de tomates. |  |
+| `1e32081da9` | non comprare il pesce: è troppo caro. | non kom-PRA-re il PE-she: e TROP-po KA-ro. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `17cdacba18` | grazie! a stasera. | GRAT-tsie! a sta-SE-ra. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `c99f8e32aa` | ciao! adesso sono a Milano. | CHA-o! a-DES-so SO-no a mi-LA-no. | Un mensaje desde Milán: ¡Hola! Ahora estoy en Milán. |  |
+| `d0cc0d4a84` | è la mia prima volta qui, è molto bello. | e la MI-a PRI-ma VOL-ta kui, e MOL-to BEL-lo. | Un mensaje desde Milán: Es mi primera vez aquí, y es muy bonito. |  |
+| `95db3cda98` | ieri sono andata al museo. | YE-ri SO-no an-DA-ta al mu-ZE-o. | Un mensaje desde Milán: Ayer fui al museo. |  |
+| `18917f1e16` | il cibo è molto buono, e non è caro. | il CHI-bo e MOL-to BUO-no, e non e KA-ro. | Un mensaje desde Milán: La comida es muy buena y no es cara. |  |
+| `3e91e4331c` | domani piove, quindi resto in albergo. | do-MA-ni PIO-ve, KUIN-di RE-sto in al-BER-go. | Un mensaje desde Milán: Mañana va a llover, así que me quedo en el hotel. |  |
+| `08e698fab9` | mi manchi! | mi MAN-ki! | Un mensaje desde Milán: ¡Te extraño! |  |
+| `3a4a0eb005` | ciao, amore! come stai oggi? | CHA-o, a-MO-re! KO-me STA-i OD-dyi? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `8a2a455fc4` | tua mamma dice che hai la febbre. | TU-a MAM-ma DI-che ke A-i la FEB-bre. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `093d51b427` | bevi il tè e dormi molto. | BE-vi il te e DOR-mi MOL-to. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `dbb5c756cd` | domani non andare al lavoro. | do-MA-ni non an-DA-re al la-VO-ro. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `ba1656703c` | prego per te. | PRE-go per te. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `9c91f9f8c5` | guarisci presto! che Dio ti benedica! | gua-RI-shi PRE-sto! ke DI-o ti be-ne-DI-ka! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `156c966629` | un giorno Anna è andata al mercato. | un DYOR-no AN-na e an-DA-ta al mer-KA-to. | La billetera perdida: Un día, Anna fue al mercado. |  |
+| `bddbe0dbc0` | all'improvviso ha detto: "dov'è il mio portafoglio?" | al-lim-prov-VI-zo a DET-to: "do-VE il MI-o por-ta-FOL-lio?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `bcabde6e62` | era molto preoccupata. | E-ra MOL-to pre-ok-ku-PA-ta. | La billetera perdida: Estaba muy preocupada. |  |
+| `a9503eac54` | un uomo ha detto: "è il suo portafoglio?" | un UO-mo a DET-to: "e il SU-o por-ta-FOL-lio?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `2f4782b6c7` | "sì! grazie!" ha detto Anna. | "si! GRAT-tsie!" a DET-to AN-na. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Anna. |  |
+| `2d5d1ea193` | alla fine era contenta. "grazie a Dio!" | AL-la FI-ne E-ra kon-TEN-ta. "GRAT-tsie a DI-o!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

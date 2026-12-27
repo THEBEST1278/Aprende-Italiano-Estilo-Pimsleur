@@ -634,3 +634,27 @@ return {
   "wifi": L("el wifi", ["wifi"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Giulia": { en: "Giulia (un nombre)", match: ["giulia"] },
+  "insegnante": { en: "maestra, maestro", match: ["maestra"] },
+  "musica": { en: "música", match: ["música"] },
+  "tra": { en: "dentro de", match: [] },
+  "molta": { en: "mucha", match: ["mucha"] },
+  "vai": { en: "ve; vas", match: ["ve"] },
+  "pane": { en: "pan", match: ["pan"] },
+  "latte": { en: "leche", match: ["leche"] },
+  "uova": { en: "huevos", match: ["huevos"] },
+  "comprare": { en: "comprar (non comprare: no compres)", match: [] },
+  "pesce": { en: "pescado", match: ["pescado"] },
+  "Milano": { en: "Milán", match: ["milán"] },
+  "cibo": { en: "comida", match: ["comida"] },
+  "amore": { en: "amor", match: ["amor"] },
+  "bevi": { en: "toma, bebe", match: ["toma"] },
+  "tè": { en: "té", match: ["té"] },
+  "Anna": { en: "Anna (un nombre)", match: ["anna"] },
+  "detto": { en: "dicho (ha detto: dijo)", match: [] },
+  "uomo": { en: "un hombre", match: ["un hombre"] },
+  "suo": { en: "su", match: [] },
+});

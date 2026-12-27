@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 777 recorded so far.
+For a man: these are the forms a man says. 0 of 791 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -977,3 +977,22 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4f2d105995` | andrò | an-DRO | example for ò: iré |  |
 | `361166b269` | più | piu | name of ù (letter) |  |
 | `869900e058` | giù | dyu | example for ù: abajo |  |
+
+## Short texts
+
+| File name | Italiano | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `430e87c5cf` | aperto | a-PER-to | Letreros en la calle: Abierto |  |
+| `79fea048ea` | oggi chiuso | OD-dyi KIU-zo | Letreros en la calle: Cerrado hoy |  |
+| `fb430e74e5` | farmacia | far-ma-CHI-a | Letreros en la calle: Farmacia |  |
+| `bdda240d35` | ciao! scusa, sono in ritardo. | CHA-o! SKU-za, SO-no in ri-TAR-do. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `b26f387492` | piove molto. | PIO-ve MOL-to. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `7e2347fbac` | sono sull'autobus. | SO-no sul-LAU-to-bus. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `3f8542da1a` | arrivo al bar tra dieci minuti. | ar-RI-vo al bar tra DIE-chi mi-NU-ti. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `c227471cfc` | ho molta fame! a dopo! | o MOL-ta FA-me! a DO-po! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `156c966629` | un giorno Anna è andata al mercato. | un DYOR-no AN-na e an-DA-ta al mer-KA-to. | La billetera perdida: Un día, Anna fue al mercado. |  |
+| `bddbe0dbc0` | all'improvviso ha detto: "dov'è il mio portafoglio?" | al-lim-prov-VI-zo a DET-to: "do-VE il MI-o por-ta-FOL-lio?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `bcabde6e62` | era molto preoccupata. | E-ra MOL-to pre-ok-ku-PA-ta. | La billetera perdida: Estaba muy preocupada. |  |
+| `a9503eac54` | un uomo ha detto: "è il suo portafoglio?" | un UO-mo a DET-to: "e il SU-o por-ta-FOL-lio?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `2f4782b6c7` | "sì! grazie!" ha detto Anna. | "si! GRAT-tsie!" a DET-to AN-na. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Anna. |  |
+| `2d5d1ea193` | alla fine era contenta. "grazie a Dio!" | AL-la FI-ne E-ra kon-TEN-ta. "GRAT-tsie a DI-o!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
